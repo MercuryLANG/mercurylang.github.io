@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mercury -- Documentation</title>
+    <style>
+      body {
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+      #sidebar {
+        width: 250px;
+        background-color: #685c5c;
+        padding: 15px;
+        box-shadow: 2px 0 5px rgba(51, 46, 46, 0.1);
+        height: 100vh;
+        position: fixed;
+      }
+      #sidebar h2 {
+        text-align: center;
+      }
+      #sidebar ul {
+        list-style-type: none;
+        padding: 0;
+      }
+      #sidebar ul li {
+        margin: 10px 0;
+      }
+      #sidebar ul li a {
+        text-decoration: none;
+        color: #000000;
+        transform: scale(1);
+      }
+      #sidebar ul li a:hover {
+        text-decoration: underline;
+        color: rgb(255, 255, 255);
+        transition: color 10s ease;
+      }
+      #docs {
+        margin-left: 270px;
+        padding: 20px;
+        background-color: #ffffff;
+      }
+      code {
+        background-color: #000000;
+        color: #44ff0b;
+        padding: 2px 4px;
+        border-radius: 7px;
+        font-family: "Courier New", Courier, monospace;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="sidebar">
+      <h2>Documentation</h2>
+      <ul>
+        <li><a href="#introduction">Introduction</a></li>
+        <li><a href="#installation">Installation</a></li>
+        <li><a href="#usage">Usage</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div style="margin-left: 270px; padding: 20px" id="docs">
+      <h1 id="introduction">Introduction</h1>
+      <p>Welcome to the Mercury documentation.</p>
+      <p>
+        This language is still in development, so feel free to help out @
+        https://github.com/MercuryLANG/Mercury
+      </p>
+      <p>I don't know why I'm doing this XD</p>
+
+      <h1 id="installation">Installation</h1>
+      <p>
+        Download all neccesary files in the GitHub repository (Compiler,
+        interpreter, etc.)
+      </p>
+      <p>
+        The difference between the compiler and the interpreter is that the
+        interpreter runs from memory, while the compiler creates a new Python
+        file to write to.
+      </p>
+      <p>
+        The interpreter should be used in development environments, compile for
+        production!
+      </p>
+
+      <h1 id="usage">Usage</h1>
+      <p>How to use Mercury</p>
+
+      <h1>Mercury's Syntax</h1>
+      <p>
+        Mercury's syntax is similar to JavaScript in a way, even though it's
+        built off Python.
+      </p>
+      <p>
+        Your first Mercury program would probably be like every other
+        programming language:
+      </p>
+      <code>write("Hello, World!");</code>
+      <p style="color: rgb(88, 75, 75); font-size: 12px">
+        The function for printing is "write".
+      </p>
+
+      <p>To declare a variable, you would do this:</p>
+      <code>var variablexd = "Hello World!";</code>
+      <p>OR</p>
+      <code>var variablexd = 67;</code>
+      <p style="color: rgb(88, 75, 75); font-size: 12px">
+        Notice how "var" is always used to declare a variable, no matter if its
+        an <code>int</code> or a <code>string</code>.
+      </p>
+
+      <p>
+        User input can be grabbed with the <code>userinput("");</code> function.
+      </p>
+      <p>Example:</p>
+      <code>userinput("What is your name?");</code>
+      <p>This will output "What is your name?" and will wait for user input.</p>
+      <p>
+        If you would like to store the user input into a variable, you'd do:
+      </p>
+      <code> var name = userinput("What is your name? "); </code>
+      <p>Then, to print the user's name:</p>
+      <code> write("Hello, " + name + "!"); </code>
+
+      <h1>Comments</h1>
+      <p>Comments in Mercury are pretty strange.</p>
+      <p>++/-- or // can be used to make single line comments.</p>
+      <p>Multi-line comments are in development and probably wont work.</p>
+      <code>-- Hello.</code>
+      <p style="color: rgb(88, 75, 75); font-size: 12px">
+        Comments are ignored by the compiler*
+      </p>
+
+      <h1>Modules</h1>
+      <p>
+        Modules can be used to import functions and other stuff from other
+        files.
+      </p>
+      <p>To import a module, use <code>use {module};</code>.</p>
+      <p>Modules can be:</p>
+      <p>Mercury files</p>
+      <p>Python files</p>
+      <p>Or PIP libraries</p>
+
+      <p>Example:</p>
+      <code>use os;</code>
+
+      <p>
+        Please note that Mercury is still in development, so some features may
+        not work as intended.
+      </p>
+
+      <h1 id="faq">FAQ</h1>
+      <p>Q: Is Mercury open source?</p>
+      <p>
+        A: Yes. You can find the repository
+        <a href="https://github.com/MercuryLANG/Mercury">here,</a> it's built in
+        Python.
+      </p>
+
+      <p>Q: Where can I report bugs?</p>
+      <p>A: You can report bugs on the GitHub repository's issues page.</p>
+
+      <p>Q: How can I contribute?</p>
+      <p>
+        A: You can fork the repository, make changes, and create a pull request.
+      </p>
+
+      <p>Q: When does Mercury update?</p>
+      <p>A: Not much, this is just an experiment I made.</p>
+
+      <p>Q: Should I really use this?</p>
+      <p>A: Probably not.</p>
+
+      <p>Q: How do I support Mercury?</p>
+      <p>
+        A: There are several ways to support me (Epicinver, the creator of
+        mercury.), but I reccommend that all people who would like to support me
+        subscribe to my
+        <a href="https://youtube.com/@itzbuttryt">YouTube channel</a> or follow
+        my <a href="https://github.com/Epicinver">Github.</a>
+      </p>
+    </div>
+
+    <h1 style="text-align: center; color: #ff0000">
+      Thank you for using Mercury.
+    </h1>
+  </body>
+</html>
